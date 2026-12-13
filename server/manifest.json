@@ -2,7 +2,7 @@
   "name": "ORDEN 1.21.11",
   "mc": "1.21.11",
   "loader": "Fabric",
-  "rev": 11,
+  "rev": 12,
   "history": [
     {
       "rev": 1,
@@ -67,6 +67,12 @@
       "rev": 11,
       "when": "2026-12-13 11:42",
       "note": "убрал орден клиент",
+      "by": "aqq3386-collab"
+    },
+    {
+      "rev": 12,
+      "when": "2026-12-13 11:44",
+      "note": "обновил орден клиент",
       "by": "aqq3386-collab"
     }
   ],
@@ -143,6 +149,12 @@
       "file": "MouseTweaks-fabric-mc1.21.11-2.30.jar",
       "sha256": "e6718c6f35f6435294632b68ef8f251fe680bcd5324ffb4943daa41390c1c3c6",
       "size": 75618
+    },
+    {
+      "name": "ordenclient-1.0.0+1.21.11",
+      "file": "ordenclient-1.0.0+1.21.11.jar",
+      "sha256": "a1c05a100010a903a3349518fc1b21208f25d8855312931efcff4d8e1124c4e9",
+      "size": 874367
     },
     {
       "name": "sodium-fabric-0.8.14-mc1.21.11",
